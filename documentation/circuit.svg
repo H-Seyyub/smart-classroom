@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="340" viewBox="0 0 760 340">
+<rect width="760" height="340" rx="15" fill="#f8fafc"/>
+<g font-family="Arial,sans-serif" fill="#172554"><text x="30" y="34" font-size="21" font-weight="bold">Smart Classroom | Circuit diagram</text><text x="30" y="58" font-size="13">Arduino Uno · LDR voltage divider · LED output</text></g>
+<rect x="30" y="85" width="135" height="220" rx="10" fill="#176b90"/>
+<g fill="#ffffff" font-family="Arial,sans-serif" font-size="15"><text x="48" y="112" font-weight="bold">Arduino Uno</text><text x="119" y="144">5V</text><text x="119" y="184">A0</text><text x="119" y="232">D8</text><text x="106" y="283">GND</text></g>
+<g fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M165 139H230" stroke="#dc2626"/><path d="M290 139H340V279" stroke="#b45309"/><path d="M165 179H340" stroke="#ca8a04"/><path d="M165 227H460V139H490" stroke="#2563eb"/><path d="M165 279H680V139H645" stroke="#334155"/>
+<path d="M230 139l5 -9 10 18 10 -18 10 18 10 -18 10 18 5 -9" stroke="#475569"/>
+<path d="M340 193V201l-9 5 18 10 -18 10 18 10 -18 10 9 5V279" stroke="#475569"/>
+<path d="M340 193V201 M340 251V279" stroke="#475569"/>
+<path d="M490 139H510 M540 139H570" stroke="#475569"/>
+<path d="M510 125L537 139L510 153Z M540 124V154" stroke="#dc2626" fill="#fee2e2"/>
+<path d="M570 139l5 -9 10 18 10 -18 10 18 10 -18 10 18 5 -9H645" stroke="#475569"/>
+<path d="M240 105l10 13 M253 101l10 13 M549 112l13 -12 M555 122l13 -12" stroke="#b45309" stroke-width="2"/>
+</g>
+<rect x="327" y="195" width="26" height="60" fill="#f8fafc"/>
+<path d="M340 195V201l-9 5 18 10 -18 10 18 10 -18 10 9 5V255" fill="none" stroke="#475569" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="340" cy="179" r="5" fill="#ca8a04"/><circle cx="340" cy="279" r="5" fill="#334155"/>
+<g font-family="Arial,sans-serif" font-size="14" fill="#172554"><text x="242" y="166">LDR</text><text x="357" y="231">10 kΩ</text><text x="495" y="174">LED (+ to −)</text><text x="573" y="115">220 Ω</text><text x="385" y="300">Common ground</text></g>
+</svg>
