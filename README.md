@@ -29,6 +29,8 @@ An Arduino Uno prototype that automatically switches a classroom light on in dar
 
 The LDR and fixed resistor form a voltage divider. With this wiring, the analog reading decreases as the environment becomes darker.
 
+![Circuit diagram](documentation/circuit.svg)
+
 ## Getting started
 
 1. Open [Smart_Classroom.ino](Smart_Classroom/Smart_Classroom.ino) in Arduino IDE.
